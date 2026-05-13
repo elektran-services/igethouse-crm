@@ -1,0 +1,4 @@
+const admin = require('firebase-admin');
+
+// Since we are logged in via the Firebase CLI, we can use application default credentials.
+// Or we can just use the fact that firebase auth:import expects a CSV file.

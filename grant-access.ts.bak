@@ -1,0 +1,51 @@
+import { google } from 'googleapis';
+import * as dotenv from 'dotenv';
+import * as path from 'path';
+
+dotenv.config({ path: '.env.local' });
+
+async function grantAccess() {
+    const spreadsheetId = process.env.GOOGLE_SHEET_ID;
+    const email = 'operations@iicocece.com';
+
+    if (!spreadsheetId) {
+        console.error('GOOGLE_SHEET_ID not found in .env.local');
+        return;
+    }
+
+    try {
+        const auth = new google.auth.GoogleAuth({
+            credentials: {
+                client_email: process.env.GOOGLE_CLIENT_EMAIL,
+                private_key: process.env.GOOGLE_PRIVATE_KEY?.replace(/\\n/g, '\n'),
+            },
+            scopes: [
+                'https://www.googleapis.com/auth/spreadsheets',
+                'https://www.googleapis.com/auth/drive.file',
+                'https://www.googleapis.com/auth/drive'
+            ],
+        });
+
+        const drive = google.drive({ version: 'v3', auth });
+
+        console.log(`Granting editor access to ${email} for spreadsheet ${spreadsheetId}...`);
+
+        const res = await drive.permissions.create({
+            fileId: spreadsheetId,
+            requestBody: {
+                role: 'writer',
+                type: 'user',
+                emailAddress: email,
+            },
+        });
+
+        console.log('Access granted:', res.data);
+    } catch (error) {
+        console.error('Failed to grant access:', error.message);
+        if (error.response?.data) {
+            console.error('Response data:', error.response.data);
+        }
+    }
+}
+
+grantAccess();

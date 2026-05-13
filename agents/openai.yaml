@@ -1,0 +1,3 @@
+name: repo-analyzer
+description: Analyzes the project for issues and generates a prioritized, file-by-file implementation checklist without taking any action to modify files.
+allow_implicit_invocation: false

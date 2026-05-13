@@ -1,0 +1,342 @@
+[2026-03-29T00:22:08.362Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[2026-03-29T00:22:08.370Z] > authorizing via signed-in user (ayodeji@revenstrat.com)
+[2026-03-29T00:22:08.370Z] [iam] checking project iicocece-sales-dash for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[2026-03-29T00:22:08.371Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:22:08.371Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:22:08.372Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions [none]
+[2026-03-29T00:22:08.372Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions  x-goog-user-project=iicocece-sales-dash
+[2026-03-29T00:22:08.372Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[2026-03-29T00:22:10.046Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions 200
+[2026-03-29T00:22:10.046Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[2026-03-29T00:22:10.047Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:22:10.047Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:22:10.048Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/iicocece-sales-dash [none]
+[2026-03-29T00:22:10.692Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/iicocece-sales-dash 200
+[2026-03-29T00:22:10.693Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/iicocece-sales-dash {"projectId":"iicocece-sales-dash","projectNumber":"936295626431","displayName":"iicocece Sales Dashboard","name":"projects/iicocece-sales-dash","resources":{"hostingSite":"iicocece-sales-dash"},"state":"ACTIVE","etag":"1_1e7245fa-a03f-42ae-8e57-c37b1cea70a9"}
+
+   Thank you for trying our early preview of Next.js support on Firebase Hosting.
+   During the preview, support is best-effort and breaking changes can be expected. Proceed with caution.
+   The integration is known to work with Next.js version 12 - 15.0. You may encounter errors.
+
+   Documentation: https://firebase.google.com/docs/hosting/frameworks/nextjs
+   File a bug: https://github.com/firebase/firebase-tools/issues/new?template=bug_report.md
+   Submit a feature request: https://github.com/firebase/firebase-tools/issues/new?template=feature_request.md
+
+   We'd love to learn from you. Express your interest in helping us shape the future of Firebase Hosting: https://goo.gle/41enW5X
+
+[2026-03-29T00:22:25.570Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:22:25.570Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:22:25.571Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/iicocece-sales-dash/sites/iicocece-sales-dash [none]
+[2026-03-29T00:22:27.208Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/iicocece-sales-dash/sites/iicocece-sales-dash 200
+[2026-03-29T00:22:27.209Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/iicocece-sales-dash/sites/iicocece-sales-dash {"name":"projects/iicocece-sales-dash/sites/iicocece-sales-dash","defaultUrl":"https://iicocece-sales-dash.web.app","type":"DEFAULT_SITE"}
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+- Environments: .env.local
+
+
+  Creating an optimized production build ...
+
+
+[317.02ms] [@tailwindcss/postcss] src\app\globals.css
+
+[  0.17ms]   Γå│ Quick bail check
+[ 68.01ms]   Γå│ Setup compiler
+[  0.88ms]     Γå│ PostCSS AST -> Tailwind CSS AST
+[ 67.03ms]     Γå│ Create compiler
+[  0.94ms]   Γå│ Register full rebuild paths
+[ 15.31ms]   Γå│ Setup scanner
+[106.85ms]   Γå│ Scan for candidates
+[ 46.43ms]   Γå│ Register dependency messages
+[ 36.10ms]   Γå│ Build utilities
+[ 39.18ms]   Γå│ Optimization
+[  1.19ms]     Γå│ AST -> CSS
+[ 33.49ms]     Γå│ Lightning CSS
+[  4.46ms]     Γå│ CSS -> PostCSS AST
+[  3.18ms]   Γå│ Update PostCSS AST
+
+
+Γ£ô Compiled successfully in 17.0s
+
+  Running TypeScript ...
+
+  Collecting page data using 19 workers ...
+
+  Generating static pages using 19 workers (0/12) ...
+
+  Generating static pages using 19 workers (3/12) 
+
+  Generating static pages using 19 workers (6/12) 
+
+  Generating static pages using 19 workers (9/12) 
+
+Γ£ô Generating static pages using 19 workers (12/12) in 2.5s
+
+  Finalizing page optimization ...
+
+
+
+Route (app)
+Γöî Γùï /
+Γö£ Γùï /_not-found
+Γö£ ╞Æ /api/deals
+Γö£ Γùï /dashboard
+Γö£ Γùï /dashboard/analytics
+Γö£ Γùï /dashboard/leads
+Γö£ Γùï /dashboard/pipeline
+Γö£ Γùï /dashboard/products
+Γö£ Γùï /dashboard/settings
+Γöö Γùï /dashboard/team
+
+
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+
+
+Building a Cloud Function to run this application. This is needed due to:
+ ΓÇó non-static component /api/deals/route
+
+[2026-03-29T00:23:28.896Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:23:28.897Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:23:28.897Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/iicocece-sales-dash/sites/iicocece-sales-dash [none]
+[2026-03-29T00:23:30.465Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/iicocece-sales-dash/sites/iicocece-sales-dash 200
+[2026-03-29T00:23:30.465Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/iicocece-sales-dash/sites/iicocece-sales-dash {"name":"projects/iicocece-sales-dash/sites/iicocece-sales-dash","defaultUrl":"https://iicocece-sales-dash.web.app","type":"DEFAULT_SITE"}
+npm warn EBADENGINE Unsupported engine {
+npm warn EBADENGINE   package: 'firebase-frameworks@0.11.8',
+npm warn EBADENGINE   required: { node: '^16.0.0 || ^18.0.0 || ^20.0.0 || ^22.0.0' },
+npm warn EBADENGINE   current: { node: 'v24.14.1', npm: '11.11.0' }
+npm warn EBADENGINE }
+
+up to date in 40s
+
+60 packages are looking for funding
+  run `npm fund` for details
+[2026-03-29T00:24:17.331Z] [web frameworks] effective firebase.json:  {
+  "hosting": [
+    {
+      "source": ".",
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "site": "iicocece-sales-dash",
+      "rewrites": [
+        {
+          "source": "**",
+          "function": {
+            "functionId": "ssriicocecesalesdash",
+            "region": "us-central1",
+            "pinTag": true
+          }
+        }
+      ],
+      "redirects": [],
+      "headers": [
+        {
+          "source": "/_global-error",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/_global-error/layout,_N_T_/_global-error/page,_N_T_/_global-error"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/pipeline",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/pipeline/layout,_N_T_/dashboard/pipeline/page,_N_T_/dashboard/pipeline"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/leads",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/leads/layout,_N_T_/dashboard/leads/page,_N_T_/dashboard/leads"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/analytics",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/analytics/layout,_N_T_/dashboard/analytics/page,_N_T_/dashboard/analytics"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/products",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/products/layout,_N_T_/dashboard/products/page,_N_T_/dashboard/products"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/team",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/team/layout,_N_T_/dashboard/team/page,_N_T_/dashboard/team"
+            }
+          ]
+        },
+        {
+          "source": "/_not-found",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/_not-found/layout,_N_T_/_not-found/page,_N_T_/_not-found"
+            }
+          ]
+        },
+        {
+          "source": "/favicon.ico",
+          "headers": [
+            {
+              "key": "cache-control",
+              "value": "public, max-age=0, must-revalidate"
+            },
+            {
+              "key": "content-type",
+              "value": "image/x-icon"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/favicon.ico/layout,_N_T_/favicon.ico/route,_N_T_/favicon.ico"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/page,_N_T_/dashboard"
+            }
+          ]
+        },
+        {
+          "source": "/dashboard/settings",
+          "headers": [
+            {
+              "key": "x-nextjs-stale-time",
+              "value": "300"
+            },
+            {
+              "key": "x-nextjs-prerender",
+              "value": "1"
+            },
+            {
+              "key": "x-next-cache-tags",
+              "value": "_N_T_/layout,_N_T_/dashboard/layout,_N_T_/dashboard/settings/layout,_N_T_/dashboard/settings/page,_N_T_/dashboard/settings"
+            }
+          ]
+        }
+      ],
+      "cleanUrls": true,
+      "trailingSlash": false,
+      "public": ".firebase\\iicocece-sales-dash\\hosting",
+      "webFramework": "next_ssr"
+    }
+  ],
+  "functions": [
+    {
+      "source": ".firebase\\iicocece-sales-dash\\functions",
+      "codebase": "firebase-frameworks-iicocece-sales-dash"
+    }
+  ]
+}
+[2026-03-29T00:24:17.334Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[2026-03-29T00:24:17.334Z] > authorizing via signed-in user (ayodeji@revenstrat.com)
+[2026-03-29T00:24:17.335Z] [iam] checking project iicocece-sales-dash for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[2026-03-29T00:24:17.338Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:24:17.338Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:24:17.339Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions [none]
+[2026-03-29T00:24:17.339Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions  x-goog-user-project=iicocece-sales-dash
+[2026-03-29T00:24:17.339Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[2026-03-29T00:24:18.765Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions 200
+[2026-03-29T00:24:18.765Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/iicocece-sales-dash:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[2026-03-29T00:24:18.766Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:24:18.766Z] Checked if tokens are valid: true, expires at: 1774746448294
+[2026-03-29T00:24:18.766Z] >>> [apiv2][query] GET https://cloudfunctions.googleapis.com/v1/projects/iicocece-sales-dash/locations/-/functions [none]
+[2026-03-29T00:24:19.517Z] <<< [apiv2][status] GET https://cloudfunctions.googleapis.com/v1/projects/iicocece-sales-dash/locations/-/functions 403
+[2026-03-29T00:24:19.517Z] <<< [apiv2][body] GET https://cloudfunctions.googleapis.com/v1/projects/iicocece-sales-dash/locations/-/functions {"error":{"code":403,"message":"Cloud Functions API has not been used in project iicocece-sales-dash before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=iicocece-sales-dash then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.","status":"PERMISSION_DENIED","details":[{"@type":"type.googleapis.com/google.rpc.ErrorInfo","reason":"SERVICE_DISABLED","domain":"googleapis.com","metadata":{"serviceTitle":"Cloud Functions API","service":"cloudfunctions.googleapis.com","containerInfo":"iicocece-sales-dash","activationUrl":"https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=iicocece-sales-dash","consumer":"projects/iicocece-sales-dash"}},{"@type":"type.googleapis.com/google.rpc.LocalizedMessage","locale":"en-US","message":"Cloud Functions API has not been used in project iicocece-sales-dash before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=iicocece-sales-dash then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry."},{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Google developers console API activation","url":"https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=iicocece-sales-dash"}]}]}}
+[2026-03-29T00:24:19.518Z] [functions] failed to list functions for iicocece-sales-dash
+[2026-03-29T00:24:19.518Z] [functions] Request to https://cloudfunctions.googleapis.com/v1/projects/iicocece-sales-dash/locations/-/functions had HTTP Error: 403, Cloud Functions API has not been used in project iicocece-sales-dash before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=iicocece-sales-dash then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+[2026-03-29T00:24:19.969Z] FirebaseError: Request to https://cloudfunctions.googleapis.com/v1/projects/iicocece-sales-dash/locations/-/functions had HTTP Error: 403, Cloud Functions API has not been used in project iicocece-sales-dash before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/cloudfunctions.googleapis.com/overview?project=iicocece-sales-dash then retry. If you enabled this API recently, wait a few minutes for the action to propagate to our systems and retry.
+    at responseToError (C:\Users\AyodejiPF\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\AyodejiPF\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:333:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+
+Error: Failed to list functions for iicocece-sales-dash

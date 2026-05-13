@@ -1,0 +1,16 @@
+{
+  "users": [
+    {"email": "ayodeji@revenstrat.com", "passwordHash": "R09EaGVscFVT", "localId": "uid_admin_1"},
+    {"email": "ayodejipeterfalope@gmail.com", "passwordHash": "R09EaGVscFVT", "localId": "uid_admin_2"},
+    {"email": "operations@iicocece.com", "passwordHash": "b3BlcmF0aW9ucw==", "localId": "uid_admin_3"},
+    {"email": "ayodeji@igethouse.com", "passwordHash": "R09EaGVscFVT", "localId": "uid_admin_4"},
+    {"email": "digitaltransformation@revenstrat.com", "passwordHash": "UlZTQCNhY2NlJCQ=", "localId": "uid_std_1"},
+    {"email": "humanresource@revenstrat.com", "passwordHash": "UlZTQCNhY2NlJCQ=", "localId": "uid_std_2"},
+    {"email": "digitaltransformation@igethouse.com", "passwordHash": "UlZTQCNhY2NlJCQ=", "localId": "uid_std_3"},
+    {"email": "humanresource@igethouse.com", "passwordHash": "UlZTQCNhY2NlJCQ=", "localId": "uid_std_4"},
+    {"email": "ceo@iicocece.com", "passwordHash": "Y2Vv", "localId": "uid_std_5"},
+    {"email": "gm@iicocece.com", "passwordHash": "Z20=", "localId": "uid_std_6"},
+    {"email": "advisory@iicocece.com", "passwordHash": "YWR2aXNvcnk=", "localId": "uid_std_7"},
+    {"email": "vistacare@iicocece.com", "passwordHash": "dmlzdGFiZG0=", "localId": "uid_std_8"}
+  ]
+}

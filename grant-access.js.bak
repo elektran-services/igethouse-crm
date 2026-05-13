@@ -1,0 +1,60 @@
+const { google } = require('googleapis');
+const fs = require('fs');
+const path = require('path');
+
+// Basic env parser
+function loadEnv() {
+    const envPath = path.resolve('.env.local');
+    if (!fs.existsSync(envPath)) return;
+    const content = fs.readFileSync(envPath, 'utf8');
+    content.split('\n').forEach(line => {
+        const [key, ...value] = line.split('=');
+        if (key && value.length) {
+            process.env[key.trim()] = value.join('=').trim().replace(/^"(.*)"$/, '$1').replace(/^'(.*)'$/, '$1');
+        }
+    });
+}
+
+loadEnv();
+
+async function grantAccess() {
+    const spreadsheetId = process.env.GOOGLE_SHEET_ID;
+    const email = 'operations@iicocece.com';
+
+    if (!spreadsheetId) {
+        console.error('GOOGLE_SHEET_ID not found');
+        return;
+    }
+
+    try {
+        const auth = new google.auth.GoogleAuth({
+            credentials: {
+                client_email: process.env.GOOGLE_CLIENT_EMAIL,
+                private_key: process.env.GOOGLE_PRIVATE_KEY?.replace(/\\n/g, '\n'),
+            },
+            scopes: [
+                'https://www.googleapis.com/auth/drive',
+                'https://www.googleapis.com/auth/spreadsheets'
+            ],
+        });
+
+        const drive = google.drive({ version: 'v3', auth });
+
+        console.log(`Granting editor access to ${email} for spreadsheet ${spreadsheetId}...`);
+
+        const res = await drive.permissions.create({
+            fileId: spreadsheetId,
+            requestBody: {
+                role: 'writer',
+                type: 'user',
+                emailAddress: email,
+            },
+        });
+
+        console.log('Access granted:', res.data);
+    } catch (error) {
+        console.error('Failed to grant access:', error.message);
+    }
+}
+
+grantAccess();
